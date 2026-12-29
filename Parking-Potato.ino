@@ -2,12 +2,12 @@
 
 #define debug false            // Set to "true" to enable serial debugging
 
-const int redLED = 5;          // Red LED, pin 5
-const int yellowLED = 6;       // Yellow LED, pin 6
-const int greenLED = 7;        // Green LED, pin 7
-const int echoPin = 8;         // Echo, pin 8
-const int triggerPin = 9;      // Trigger, pin 9
-const int buttonPin = 11;      // Button, pin 11
+#define redLED 5               // Red LED, pin 5
+#define yellowLED 6            // Yellow LED, pin 6
+#define greenLED 7             // Green LED, pin 7
+#define echoPin 8              // Echo, pin 8
+#define triggerPin 9           // Trigger, pin 9
+#define buttonPin 11           // Button, pin 11
 
 int stop = 24;                 // Default stop distance of 24 inches
 int warning = 12;              // Define the warning distance
